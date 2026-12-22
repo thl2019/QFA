@@ -49,6 +49,7 @@ Preprints of the following articles can be found in the references/ directory.
 
 [11] T.-H. Li (2026), "Spline quantile regression with cubic and linear smoothing splines," arXiv:2603.22408, https://doi.org/10.48550/arXiv.2603.22408
 
+[12] T.-H. Li (2026), "Trigonometric quantile regression with missing values and its impact on quantile spectral analysis," arXiv:2612.34178, https://doi.org/10.48550/arXiv.2612.34178
 ## Contact
 
 For further inqueries, please contact Ta-Hsin Li (email address: thl024@outlook.com).
